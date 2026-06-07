@@ -1,0 +1,939 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anaya — Luxury Beauty Salon & Spa</title>
+  <meta name="description" content="Experience luxury beauty services — hair styling, makeup artistry, spa treatments, and more. Premium salon crafted for those who deserve the finest."/>
+  <meta name="keywords" content="luxury salon, premium spa, hair styling, makeup artistry, beauty clinic, bridal beauty"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/SplitText.min.js"></script>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══ LOADER ═══════════════════════════════════════════ -->
+<div id="loader" class="loader">
+  <div class="loader__content">
+    <div class="loader__symbol">✦</div>
+    <div class="loader__name">Anaya Beauty</div>
+    <div class="loader__bar"><div class="loader__fill"></div></div>
+    <div class="loader__sub">Mumbai's Premier Luxury Salon & Spa</div>
+  </div>
+</div>
+
+<!-- ═══ CURSOR ════════════════════════════════════════════ -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ═══ NAVBAR ════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo">
+      <span class="nav__logo-symbol">✦</span>
+      <span class="nav__logo-text">Anaya Beauty</span>
+    </a>
+
+    <ul class="nav__links">
+      <li><a href="#home" class="nav__link">Home</a></li>
+      <li><a href="#services" class="nav__link">Services</a></li>
+      <li><a href="#transformations" class="nav__link">Transformations</a></li>
+      <li><a href="#experts" class="nav__link">Experts</a></li>
+      <li><a href="#reviews" class="nav__link">Reviews</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+
+    <a href="#booking" class="nav__cta magnetic">Book Appointment</a>
+
+    <button class="nav__burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+
+  <div class="nav__mobile" id="navMobile">
+    <ul>
+      <li><a href="#home" class="nav__mobile-link">Home</a></li>
+      <li><a href="#services" class="nav__mobile-link">Services</a></li>
+      <li><a href="#transformations" class="nav__mobile-link">Transformations</a></li>
+      <li><a href="#experts" class="nav__mobile-link">Experts</a></li>
+      <li><a href="#reviews" class="nav__mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="nav__mobile-link">Contact</a></li>
+    </ul>
+    <a href="#booking" class="btn btn--primary">Book Appointment</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ══════════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero__bg">
+    <div class="hero__bg-img" style="background-image:url('https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=1920&q=90')"></div>
+    <div class="hero__bg-overlay"></div>
+    <div class="hero__particles" id="heroParticles"></div>
+  </div>
+
+  <div class="hero__deco" aria-hidden="true">
+    <div class="hero__deco-ring hero__deco-ring--1"></div>
+    <div class="hero__deco-ring hero__deco-ring--2"></div>
+    <div class="hero__deco-line hero__deco-line--1"></div>
+    <div class="hero__deco-line hero__deco-line--2"></div>
+  </div>
+
+  <div class="hero__content">
+    <div class="hero__badge">
+      <span class="hero__badge-dot"></span>
+      <span>Luxury Beauty &amp; Spa · Mumbai</span>
+    </div>
+
+    <h1 class="hero__h1">
+      <span class="hero__h1-line" data-line="1">Beauty Refined.</span>
+      <span class="hero__h1-line hero__h1-line--italic" data-line="2">Confidence Perfected.</span>
+    </h1>
+
+    <p class="hero__sub">
+      Experience Mumbai's most premium beauty services — expert care, personalized treatments, and exceptional artistry to enhance your natural beauty.</p>
+
+    <div class="hero__actions">
+      <a href="#booking" class="btn btn--primary magnetic">
+        <span>Book Appointment</span>
+        <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#services" class="btn btn--ghost magnetic">Explore Services</a>
+    </div>
+
+    <div class="hero__trust">
+      <div class="hero__trust-avatars">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&q=85" alt="client" loading="lazy"/>
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&q=85" alt="client" loading="lazy"/>
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=60&q=85" alt="client" loading="lazy"/>
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=60&q=85" alt="client" loading="lazy"/>
+      </div>
+      <div class="hero__trust-text">
+        <div class="hero__trust-stars">★★★★★</div>
+        <span>Trusted By <strong>12,000+</strong> Happy Clients</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-label="Scroll">
+    <span>Scroll</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══ MARQUEE ═══════════════════════════════════════════ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Baal Sajawat</span><span class="marquee__dot">✦</span>
+    <span>Bridal Shringar</span><span class="marquee__dot">✦</span>
+    <span>Luxury Facial</span><span class="marquee__dot">✦</span>
+    <span>Mehendi Art</span><span class="marquee__dot">✦</span>
+    <span>Ayurvedic Spa</span><span class="marquee__dot">✦</span>
+    <span>Nail Artistry</span><span class="marquee__dot">✦</span>
+    <span>Hair Coloring</span><span class="marquee__dot">✦</span>
+    <span>Skin Treatment</span><span class="marquee__dot">✦</span>
+    <span>Baal Sajawat</span><span class="marquee__dot">✦</span>
+    <span>Bridal Shringar</span><span class="marquee__dot">✦</span>
+    <span>Luxury Facial</span><span class="marquee__dot">✦</span>
+    <span>Mehendi Art</span><span class="marquee__dot">✦</span>
+    <span>Ayurvedic Spa</span><span class="marquee__dot">✦</span>
+    <span>Nail Artistry</span><span class="marquee__dot">✦</span>
+    <span>Hair Coloring</span><span class="marquee__dot">✦</span>
+    <span>Skin Treatment</span><span class="marquee__dot">✦</span>
+  </div>
+</div>
+
+<!-- ═══ EXPERIENCE / STORYTELLING ═══════════════════════ -->
+<section class="experience" id="experience">
+  <div class="experience__header">
+    <span class="eyebrow">The Art of Beauty</span>
+    <h2 class="section-title">Every Detail Crafted<br/><em>Around Your Beauty</em></h2>
+  </div>
+
+  <div class="experience__grid">
+    <div class="exp-item exp-item--large">
+      <div class="exp-item__img">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=85" alt="Hair Styling" loading="lazy"/>
+        <div class="exp-item__overlay">
+          <span class="exp-item__tag">Hair Styling</span>
+          <h3>Sculpted to Perfection</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-item__img">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700&q=85" alt="Makeup Artistry" loading="lazy"/>
+        <div class="exp-item__overlay">
+          <span class="exp-item__tag">Makeup Artistry</span>
+          <h3>Art on Every Face</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-item__img">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700&q=85" alt="Luxury Facial" loading="lazy"/>
+        <div class="exp-item__overlay">
+          <span class="exp-item__tag">Luxury Facial</span>
+          <h3>Radiance Restored</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-item__img">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&q=85" alt="Spa Treatment" loading="lazy"/>
+        <div class="exp-item__overlay">
+          <span class="exp-item__tag">Spa Therapy</span>
+          <h3>Pure Serenity</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item exp-item--wide">
+      <div class="exp-item__img">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&q=85" alt="Bridal Beauty" loading="lazy"/>
+        <div class="exp-item__overlay">
+          <span class="exp-item__tag">Bridal Beauty</span>
+          <h3>Your Perfect Day, Perfected</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ══════════════════════════════════════════ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">What We Offer</span>
+      <h2 class="section-title">Premium Services<br/><em>Crafted For You</em></h2>
+      <p class="section-sub">Each treatment is a bespoke ritual, designed to elevate your natural beauty and leave you feeling extraordinary.</p>
+    </div>
+
+    <div class="services__grid">
+
+      <article class="service-card">
+        <div class="service-card__media">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=85" alt="Hair Styling" loading="lazy"/>
+          <div class="service-card__shine"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">01</span>
+          <h3>Hair Styling</h3>
+          <p>Transformative cuts, blowouts, and signature styles crafted by master stylists who understand the art of hair.</p>
+          <div class="service-card__meta">
+            <span>⏱ From 45 min</span>
+            <span>From ₹1,499</span>
+          </div>
+          <a href="#booking" class="service-card__link">Reserve →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__media">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=85" alt="Hair Coloring" loading="lazy"/>
+          <div class="service-card__shine"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">02</span>
+          <h3>Hair Coloring</h3>
+          <p>Balayage, highlights, and full-color transformations using premium pigments that deliver luminous, lasting results.</p>
+          <div class="service-card__meta">
+            <span>⏱ From 90 min</span>
+            <span>From ₹2,499</span>
+          </div>
+          <a href="#booking" class="service-card__link">Reserve →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__media">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=85" alt="Bridal Makeup" loading="lazy"/>
+          <div class="service-card__shine"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">03</span>
+          <h3>Bridal Shringar</h3>
+          <p>Flawless, long-lasting bridal looks crafted to celebrate your beauty on the most important day of your life.</p>
+          <div class="service-card__meta">
+            <span>⏱ From 120 min</span>
+            <span>From ₹3,999</span>
+          </div>
+          <a href="#booking" class="service-card__link">Reserve →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__media">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=85" alt="Luxury Facial" loading="lazy"/>
+          <div class="service-card__shine"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">04</span>
+          <h3>Luxury Facial</h3>
+          <p>Rare botanical serums, gold facials, and advanced Ayurvedic techniques for visibly transformed, radiant skin.</p>
+          <div class="service-card__meta">
+            <span>⏱ From 60 min</span>
+            <span>From ₹2,799</span>
+          </div>
+          <a href="#booking" class="service-card__link">Reserve →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__media">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=85" alt="Nail Art" loading="lazy"/>
+          <div class="service-card__shine"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">05</span>
+          <h3>Nail Artistry</h3>
+          <p>Meticulous nail art, gel extensions, and luxurious manicures that transform your hands into works of art.</p>
+          <div class="service-card__meta">
+            <span>⏱ From 50 min</span>
+            <span>From ₹1,199</span>
+          </div>
+          <a href="#booking" class="service-card__link">Reserve →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__media">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=85" alt="Spa Therapy" loading="lazy"/>
+          <div class="service-card__shine"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__num">06</span>
+          <h3>Ayurvedic Spa</h3>
+          <p>Full-body Abhyanga massage, herbal wraps, and aromatherapy rooted in pure Indian Ayurvedic wellness tradition.</p>
+          <div class="service-card__meta">
+            <span>⏱ From 75 min</span>
+            <span>From ₹3,499</span>
+          </div>
+          <a href="#booking" class="service-card__link">Reserve →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TRANSFORMATIONS ═══════════════════════════════════ -->
+<section class="transformations" id="transformations">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Before & After</span>
+      <h2 class="section-title">Real Transformations,<br/><em>Real Results</em></h2>
+      <p class="section-sub">Witness the artistry of our beauty experts through stunning real-client transformations.</p>
+    </div>
+
+    <div class="transforms__grid">
+
+      <div class="transform-card">
+        <div class="transform-card__slider" data-slider>
+          <div class="transform-card__after">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=85" alt="After transformation" loading="lazy"/>
+            <span class="transform-label transform-label--after">After</span>
+          </div>
+          <div class="transform-card__before">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=700&q=85" alt="Before transformation" loading="lazy"/>
+            <span class="transform-label transform-label--before">Before</span>
+          </div>
+          <div class="transform-card__handle">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 12l-4 0M16 12l4 0M8 12l4-4M8 12l4 4M16 12l-4-4M16 12l-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="transform-card__info">
+          <strong>Hair Color Transformation</strong>
+          <span>Balayage & Toning · 3.5 hours</span>
+        </div>
+      </div>
+
+      <div class="transform-card">
+        <div class="transform-card__slider" data-slider>
+          <div class="transform-card__after">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700&q=85" alt="After transformation" loading="lazy"/>
+            <span class="transform-label transform-label--after">After</span>
+          </div>
+          <div class="transform-card__before">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=85" alt="Before transformation" loading="lazy"/>
+            <span class="transform-label transform-label--before">Before</span>
+          </div>
+          <div class="transform-card__handle">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 12l-4 0M16 12l4 0M8 12l4-4M8 12l4 4M16 12l-4-4M16 12l-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="transform-card__info">
+          <strong>Bridal Makeup Artistry</strong>
+          <span>Full Bridal Glam · 2 hours</span>
+        </div>
+      </div>
+
+      <div class="transform-card">
+        <div class="transform-card__slider" data-slider>
+          <div class="transform-card__after">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700&q=85" alt="After transformation" loading="lazy"/>
+            <span class="transform-label transform-label--after">After</span>
+          </div>
+          <div class="transform-card__before">
+            <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=700&q=85" alt="Before transformation" loading="lazy"/>
+            <span class="transform-label transform-label--before">Before</span>
+          </div>
+          <div class="transform-card__handle">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8 12l-4 0M16 12l4 0M8 12l4-4M8 12l4 4M16 12l-4-4M16 12l-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+        <div class="transform-card__info">
+          <strong>Luxury Skin Facial</strong>
+          <span>Deep Skin Rejuvenation · 90 min</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PARALLAX QUOTE ════════════════════════════════════ -->
+<section class="parallax-quote" id="parallaxQuote">
+  <div class="parallax-quote__bg" id="parallaxBg" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1920&q=85')"></div>
+  <div class="parallax-quote__overlay"></div>
+  <div class="parallax-quote__particles" id="quoteParticles"></div>
+  <div class="parallax-quote__content">
+    <span class="eyebrow eyebrow--light">Our Philosophy</span>
+    <h2 class="parallax-quote__text">
+      "Beauty Is More Than A Service.<br/><em>It Is An Experience.</em>"
+    </h2>
+    <div class="parallax-quote__line"></div>
+    <p>Every visit is a journey. Every treatment, a ritual.</p>
+  </div>
+</section>
+
+<!-- ═══ WHY CHOOSE US ═════════════════════════════════════ -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2 class="section-title">The Anaya<br/><em>Difference</em></h2>
+    </div>
+
+    <div class="why__grid">
+      <div class="why-card">
+        <div class="why-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 6l3.5 10.5H38l-8.8 6.4 3.4 10.4L24 27l-8.6 6.3 3.4-10.4L10 16.5h10.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Certified Professionals</h3>
+        <p>All our artists are certified by VLCC, Lakme Academy, and CIDESCO — India's finest beauty professionals.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5"/><path d="M24 16v8l5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Premium Beauty Products</h3>
+        <p>We use only premium brands — Kama Ayurveda, Forest Essentials, and Lakme Pro — for your skin and hair.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 10c-7.7 0-14 6.3-14 14 0 5.5 3.2 10.3 7.8 12.7L24 42l6.2-5.3C34.8 34.3 38 29.5 38 24c0-7.7-6.3-14-14-14z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Personalized Consultation</h3>
+        <p>Every visit begins with a free consultation to understand your unique skin and hair needs perfectly.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="10" width="32" height="28" rx="6" stroke="currentColor" stroke-width="1.5"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Luxury Environment</h3>
+        <p>Our salon is a sanctuary — premium interiors, soft lighting, and a serene ambiance designed to make you feel royal.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M20 24l4 4 8-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Hygiene & Safety</h3>
+        <p>WHO-approved sterilization protocols and premium hygiene standards ensure your complete safety every visit.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M12 36l8-8 6 6 10-14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Latest Techniques</h3>
+        <p>From the latest Korean beauty innovations to traditional Ayurvedic therapies — we bring you the very best.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EXPERTS ════════════════════════════════════════════ -->
+<section class="experts" id="experts">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Our Team</span>
+      <h2 class="section-title">Meet The Experts<br/><em>Behind Your Beauty</em></h2>
+      <p class="section-sub">VLCC, Lakme Academy & CIDESCO trained artists passionate about elevating your confidence through beauty.</p>
+    </div>
+
+    <div class="experts__grid">
+
+      <div class="expert-card">
+        <div class="expert-card__img">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&q=85" alt="Priya Sharma" loading="lazy"/>
+          <div class="expert-card__socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29C8.3 20.52 8 19.14 8 18c0-.84.88-4.46.88-4.46s-.22-.45-.22-1.12c0-1.05.61-1.83 1.37-1.83.64 0 .95.48.95 1.07 0 .65-.42 1.63-.63 2.53-.18.76.37 1.37 1.11 1.37 1.33 0 2.23-1.72 2.23-3.74 0-1.55-1.05-2.72-2.95-2.72-2.16 0-3.5 1.62-3.5 3.43 0 .62.18 1.06.46 1.4.13.15.15.22.1.4l-.17.67c-.06.22-.18.3-.42.18-.93-.38-1.36-1.41-1.36-2.57 0-1.92 1.63-4.26 4.85-4.26 2.61 0 4.33 1.9 4.33 3.94 0 2.71-1.52 4.74-3.75 4.74-.75 0-1.46-.41-1.71-.87l-.46 1.79c-.17.63-.62 1.42-.93 1.9.7.21 1.44.33 2.2.33 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="expert-card__info">
+          <h3>Priya Sharma</h3>
+          <span class="expert-card__role">Master Hair Stylist</span>
+          <p>12 years experience · VLCC Mumbai</p>
+        </div>
+      </div>
+
+      <div class="expert-card">
+        <div class="expert-card__img">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500&q=85" alt="Nisha Kapoor" loading="lazy"/>
+          <div class="expert-card__socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29C8.3 20.52 8 19.14 8 18c0-.84.88-4.46.88-4.46s-.22-.45-.22-1.12c0-1.05.61-1.83 1.37-1.83.64 0 .95.48.95 1.07 0 .65-.42 1.63-.63 2.53-.18.76.37 1.37 1.11 1.37 1.33 0 2.23-1.72 2.23-3.74 0-1.55-1.05-2.72-2.95-2.72-2.16 0-3.5 1.62-3.5 3.43 0 .62.18 1.06.46 1.4.13.15.15.22.1.4l-.17.67c-.06.22-.18.3-.42.18-.93-.38-1.36-1.41-1.36-2.57 0-1.92 1.63-4.26 4.85-4.26 2.61 0 4.33 1.9 4.33 3.94 0 2.71-1.52 4.74-3.75 4.74-.75 0-1.46-.41-1.71-.87l-.46 1.79c-.17.63-.62 1.42-.93 1.9.7.21 1.44.33 2.2.33 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="expert-card__info">
+          <h3>Nisha Kapoor</h3>
+          <span class="expert-card__role">Bridal Makeup Artist</span>
+          <p>8 years experience · Lakme Academy</p>
+        </div>
+      </div>
+
+      <div class="expert-card">
+        <div class="expert-card__img">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500&q=85" alt="Divya Menon" loading="lazy"/>
+          <div class="expert-card__socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29C8.3 20.52 8 19.14 8 18c0-.84.88-4.46.88-4.46s-.22-.45-.22-1.12c0-1.05.61-1.83 1.37-1.83.64 0 .95.48.95 1.07 0 .65-.42 1.63-.63 2.53-.18.76.37 1.37 1.11 1.37 1.33 0 2.23-1.72 2.23-3.74 0-1.55-1.05-2.72-2.95-2.72-2.16 0-3.5 1.62-3.5 3.43 0 .62.18 1.06.46 1.4.13.15.15.22.1.4l-.17.67c-.06.22-.18.3-.42.18-.93-.38-1.36-1.41-1.36-2.57 0-1.92 1.63-4.26 4.85-4.26 2.61 0 4.33 1.9 4.33 3.94 0 2.71-1.52 4.74-3.75 4.74-.75 0-1.46-.41-1.71-.87l-.46 1.79c-.17.63-.62 1.42-.93 1.9.7.21 1.44.33 2.2.33 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="expert-card__info">
+          <h3>Divya Menon</h3>
+          <span class="expert-card__role">Skincare Specialist</span>
+          <p>10 years experience · CIDESCO Delhi</p>
+        </div>
+      </div>
+
+      <div class="expert-card">
+        <div class="expert-card__img">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=500&q=85" alt="Riya Patel" loading="lazy"/>
+          <div class="expert-card__socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29C8.3 20.52 8 19.14 8 18c0-.84.88-4.46.88-4.46s-.22-.45-.22-1.12c0-1.05.61-1.83 1.37-1.83.64 0 .95.48.95 1.07 0 .65-.42 1.63-.63 2.53-.18.76.37 1.37 1.11 1.37 1.33 0 2.23-1.72 2.23-3.74 0-1.55-1.05-2.72-2.95-2.72-2.16 0-3.5 1.62-3.5 3.43 0 .62.18 1.06.46 1.4.13.15.15.22.1.4l-.17.67c-.06.22-.18.3-.42.18-.93-.38-1.36-1.41-1.36-2.57 0-1.92 1.63-4.26 4.85-4.26 2.61 0 4.33 1.9 4.33 3.94 0 2.71-1.52 4.74-3.75 4.74-.75 0-1.46-.41-1.71-.87l-.46 1.79c-.17.63-.62 1.42-.93 1.9.7.21 1.44.33 2.2.33 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="expert-card__info">
+          <h3>Riya Patel</h3>
+          <span class="expert-card__role">Ayurvedic Spa Therapist</span>
+          <p>9 years experience · Kairali Wellness</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ════════════════════════════════════════════ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Beauty Gallery</span>
+      <h2 class="section-title">Our Work Speaks<br/><em>For Itself</em></h2>
+    </div>
+  </div>
+  <div class="gallery__masonry">
+    <div class="gallery__item gallery__item--tall">
+      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=85" alt="Hair transformation" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Hair Styling</span></div>
+    </div>
+    <div class="gallery__item">
+      <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=85" alt="Makeup" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Makeup</span></div>
+    </div>
+    <div class="gallery__item gallery__item--wide">
+      <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900&q=85" alt="Spa" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Spa Experience</span></div>
+    </div>
+    <div class="gallery__item">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=85" alt="Nails" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Nail Art</span></div>
+    </div>
+    <div class="gallery__item gallery__item--tall">
+      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=85" alt="Facial" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Facial</span></div>
+    </div>
+    <div class="gallery__item">
+      <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=85" alt="Bridal" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Bridal Beauty</span></div>
+    </div>
+    <div class="gallery__item gallery__item--wide">
+      <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=900&q=85" alt="Hair Color" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Hair Coloring</span></div>
+    </div>
+    <div class="gallery__item">
+      <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&q=85" alt="Skincare" loading="lazy"/>
+      <div class="gallery__item-overlay"><span>Skincare</span></div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+    <button class="lightbox__prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <button class="lightbox__next" id="lightboxNext" aria-label="Next">›</button>
+    <div class="lightbox__img-wrap">
+      <img id="lightboxImg" src="" alt="Gallery image"/>
+    </div>
+    <div class="lightbox__caption" id="lightboxCaption"></div>
+  </div>
+  <div class="lightbox__backdrop" id="lightboxBackdrop"></div>
+</section>
+
+<!-- ═══ REVIEWS ════════════════════════════════════════════ -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Client Stories</span>
+      <h2 class="section-title">What Our Clients<br/><em>Say About Us</em></h2>
+    </div>
+
+    <div class="reviews__carousel" id="reviewsCarousel">
+      <div class="reviews__track" id="reviewsTrack">
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"I have visited salons across Mumbai, but Anaya Beauty is in a league of its own. The attention to detail, the ambiance, and Priya's hair styling — this is true luxury."</blockquote>
+          <div class="review-card__author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=85" alt="Camille D." loading="lazy"/>
+            <div>
+              <strong>Kavya Reddy</strong>
+              <span>Fashion Designer, Mumbai</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"Nisha transformed me on my wedding day. I cried when I saw myself — not from sadness, but because I'd never felt so beautiful. The entire team worked with such love and care. Highly recommended!"</blockquote>
+          <div class="review-card__author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=85" alt="Priya S." loading="lazy"/>
+            <div>
+              <strong>Neha Joshi</strong>
+              <span>Dulhan, Pune</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"Riya's Ayurvedic spa session was the most relaxing experience of my life. One hour and all my stress was gone. My skin was glowing — nothing like this anywhere else in Mumbai!"</blockquote>
+          <div class="review-card__author">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=80&q=85" alt="Dr. Claire M." loading="lazy"/>
+            <div>
+              <strong>Dr. Sunita Agarwal</strong>
+              <span>Dermatologist, Delhi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"Divya's facial transformed my skin in just one session. Everyone at the office kept asking what I'd done differently. The answer? Anaya Beauty. I have cancelled every other skincare appointment."</blockquote>
+          <div class="review-card__author">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=80&q=85" alt="Emma T." loading="lazy"/>
+            <div>
+              <strong>Ananya Iyer</strong>
+              <span>Brand Manager, Bengaluru</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"The moment I walked in, I knew this place was different. The fragrance, the ambiance, the staff — everything five-star. Results are life-changing. This is my permanent salon now."</blockquote>
+          <div class="review-card__author">
+            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80&q=85" alt="Léa V." loading="lazy"/>
+            <div>
+              <strong>Pooja Nair</strong>
+              <span>Entrepreneur, Hyderabad</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="reviews__controls">
+        <button class="reviews__btn reviews__btn--prev" id="reviewPrev" aria-label="Previous review">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="reviews__dots" id="reviewDots"></div>
+        <button class="reviews__btn reviews__btn--next" id="reviewNext" aria-label="Next review">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ══════════════════════════════════════════════ -->
+<section class="stats">
+  <div class="container">
+    <div class="stats__grid">
+      <div class="stat-item">
+        <span class="stat-item__num counter" data-target="12000">0</span><span class="stat-item__sym">+</span>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-item__num counter" data-target="15">0</span><span class="stat-item__sym">+</span>
+        <p>Expert Artists</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-item__num counter" data-target="8">0</span><span class="stat-item__sym"></span>
+        <p>Years of Excellence</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-item__num counter" data-target="98">0</span><span class="stat-item__sym">%</span>
+        <p>Client Satisfaction</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BOOKING CTA ════════════════════════════════════════ -->
+<section class="booking-cta" id="booking">
+  <div class="booking-cta__bg" style="background-image:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1920&q=85')"></div>
+  <div class="booking-cta__overlay"></div>
+  <div class="booking-cta__orbs" aria-hidden="true">
+    <div class="booking-cta__orb booking-cta__orb--1"></div>
+    <div class="booking-cta__orb booking-cta__orb--2"></div>
+  </div>
+  <div class="booking-cta__content">
+    <span class="eyebrow eyebrow--light">Begin Your Journey</span>
+    <h2>Ready For Your<br/><em>Next Transformation?</em></h2>
+    <p>Discover personalized beauty experiences crafted to help you look and feel your absolute best.</p>
+    <div class="booking-cta__actions">
+      <a href="#contact" class="btn btn--white magnetic">Book Appointment</a>
+      <a href="#contact" class="btn btn--outline-white magnetic">Contact Us</a>
+    </div>
+    <div class="booking-cta__note">✦ Complimentary consultation with every first booking</div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ════════════════════════════════════════════ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact__grid">
+      <div class="contact__info">
+        <span class="eyebrow">Get In Touch</span>
+        <h2 class="contact__title">Your Beauty<br/><em>Awaits</em></h2>
+        <p>We'd love to welcome you into the Anaya experience. Reach out and let us begin crafting your personal beauty journey.</p>
+
+        <div class="contact__details">
+          <div class="contact__detail">
+            <div class="contact__detail-icon">✦</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+91 98765 43210</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">✦</div>
+            <div>
+              <strong>Visit Us</strong>
+              <span>14, Linking Road, Bandra West, Mumbai 400050</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">✦</div>
+            <div>
+              <strong>Call Us</strong>
+              <span>+91 98765 43210</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">✦</div>
+            <div>
+              <strong>Opening Hours</strong>
+              <span>Mon–Sat: 9AM – 8PM<br/>Sun: 10AM – 6PM</span>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">✦</div>
+            <div>
+              <strong>Email</strong>
+              <span>hello@anayasalon.in</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Priya" required autocomplete="given-name"/>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Sharma" required autocomplete="family-name"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cemail">Email Address</label>
+          <input type="email" id="cemail" placeholder="priya@example.com" required autocomplete="email"/>
+        </div>
+        <div class="form-group">
+          <label for="service">Desired Service</label>
+          <select id="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Hair Styling</option>
+            <option>Hair Coloring</option>
+            <option>Bridal Makeup</option>
+            <option>Luxury Facial</option>
+            <option>Nail Artistry</option>
+            <option>Spa Therapy</option><option>Bridal Package</option><option>Mehendi &amp; Makeup</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" required/>
+        </div>
+        <div class="form-group">
+          <label for="message">Special Requests</label>
+          <textarea id="message" placeholder="Tell us anything special you'd like us to know…" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full magnetic">
+          <span>Reserve My Appointment</span>
+          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+          ✦ Your appointment request has been received. We will confirm within 2 hours.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="footer__logo-symbol">✦</span><span>Anaya Beauty</span>
+          </div>
+          <p>Where luxury meets artistry. Mumbai's most celebrated beauty sanctuary.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29C8.3 20.52 8 19.14 8 18c0-.84.88-4.46.88-4.46s-.22-.45-.22-1.12c0-1.05.61-1.83 1.37-1.83.64 0 .95.48.95 1.07 0 .65-.42 1.63-.63 2.53-.18.76.37 1.37 1.11 1.37 1.33 0 2.23-1.72 2.23-3.74 0-1.55-1.05-2.72-2.95-2.72-2.16 0-3.5 1.62-3.5 3.43 0 .62.18 1.06.46 1.4.13.15.15.22.1.4l-.17.67c-.06.22-.18.3-.42.18-.93-.38-1.36-1.41-1.36-2.57 0-1.92 1.63-4.26 4.85-4.26 2.61 0 4.33 1.9 4.33 3.94 0 2.71-1.52 4.74-3.75 4.74-.75 0-1.46-.41-1.71-.87l-.46 1.79c-.17.63-.62 1.42-.93 1.9.7.21 1.44.33 2.2.33 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Hair Styling</a></li>
+            <li><a href="#services">Hair Coloring</a></li>
+            <li><a href="#services">Bridal Makeup</a></li>
+            <li><a href="#services">Luxury Facial</a></li>
+            <li><a href="#services">Nail Artistry</a></li>
+            <li><a href="#services">Spa Therapy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#transformations">Transformations</a></li>
+            <li><a href="#experts">Our Experts</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Book Now</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--newsletter">
+          <h4>Stay Inspired</h4>
+          <p>Receive beauty tips, exclusive offers, and seasonal lookbook previews in your inbox.</p>
+          <form class="footer__newsletter" id="newsletterForm" novalidate>
+            <input type="email" placeholder="Your email address" aria-label="Newsletter email" required/>
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+          <div class="footer__newsletter-success" id="newsletterSuccess" role="alert">✦ Welcome to Anaya Beauty!</div>
+          <div class="footer__hours">
+            <strong>Opening Hours</strong>
+            <span>Mon – Sat: 9AM – 8PM</span>
+            <span>Sun: 10AM – 6PM</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container">
+      <p>© 2025 Anaya Luxury Beauty & Spa. All rights reserved.</p>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
